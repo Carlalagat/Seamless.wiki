@@ -1,204 +1,99 @@
-# Detailed Module Breakdown and Task Assignments
+# Project Deliverables
 
-## 1. Landing/Homepage Module
+## Overview
+This document lists all the deliverables for the Seamless web application. It covers both frontend and backend components with clear definitions for each module or endpoint.
 
-**Purpose:**  
-Create a compelling entry point that introduces users to the platform and directs them to key functionalities.
+## Frontend Deliverables
 
-**Key Features and Tasks:**
+### Main Pages
+#### Home (Landing) Page:
+- Hero section with measurement tutorial video
+- Responsive navigation bar (links: Home, About, Find Garments, Find Tailors, Contact Us)
+- Call-to-action (CTA) buttons
+- Footer with quick links, social media icons, and legal information
 
-- **Measurement Tutorial Video Integration:**
-  - **Task:** Embed a tutorial video that demonstrates how to take accurate body measurements, following the design specifications from *seamlessdesign*.
-  - **Assignment:** Leek
-  - **Acceptance Criteria:** The video loads quickly, plays seamlessly on all devices, and meets the visual layout and style guidelines as per the Figma design.
+#### About Page:
+- Company background, mission, and vision
+- Supporting visuals (images/infographics) that match Figma assets
 
-- **Navigation Structure:**
-  - **Task:** Develop clear and accessible navigation links directing users to the Self-Measurement, Tailor Selection, and Order Placement modules.
-  - **Assignment:** Leek
-  - **Acceptance Criteria:** Navigation is intuitive, responsive, and aligns with the design prototypes in *seamlessdesign*.
+#### Find Garments Page:
+- Gallery of garment designs (thumbnails and descriptions) from tailor portfolios
 
-- **Responsive Design Implementation:**
-  - **Task:** Ensure the homepage layout adapts to desktops, tablets, and mobile devices, following the responsive guidelines in the Figma design.
-  - **Assignment:** Frontend Developer C
-  - **Acceptance Criteria:** Consistent appearance and functionality across all major browsers.
+#### Find Tailors Page:
+- Search and filtering interface for tailors
+- Detailed tailor profile cards with portfolios, ratings, and reviews
 
-- **UI/UX Design Coordination:**
-  - **Task:** Collaborate with the design team to finalize color schemes, typography, and overall layout, directly referencing *seamlessdesign*.
-  - **Assignment:** UI/UX Designer
-  - **Acceptance Criteria:** Final designs are approved by project stakeholders and match the Figma prototype.
+#### Contact Us Page:
+- Responsive contact form (name, email, subject, message)
+- Display of company contact details and (optional) map integration
 
----
+### Authentication Pages
+#### Register Page:
+- Role-based registration (client, tailor, admin)
+- Integration with backend for data submission and email confirmation
 
-## 2. Self-Measurement Module @ham and Kelly
+#### Login Page:
+- Role-based login with redirection to respective dashboards
+- Error handling and session management
 
-**Purpose:**  
-Guide clients through accurately capturing their body measurements using multimedia support.
+#### Forget Password / Reset Password Pages:
+- Form to request a reset link via email
+- Secure token-based reset functionality
 
-**Key Features and Tasks:**
+### Role-Based Dashboards and Submodules
+#### Client Dashboard:
+- Key pages (e.g., “My Orders”, “Profile”) – design and functionality to be defined
 
-- **Instructional Video & Image Integration:**
-  - **Task:** Embed detailed instructional videos and high-quality images that demonstrate proper measurement techniques, as specified in the Figma design.
-  - **Assignment:** @Ham
-  - **Acceptance Criteria:** Media content loads efficiently, is accessible on all devices, and reflects the design style outlined in *seamlessdesign*.
+#### Tailor Dashboard:
+- (Assigned to Glory)
+- Modules for managing design uploads, orders, and client communications
 
-- **Interactive Measurement Guidance:**
-  - **Task:** Develop a guided form with real-time prompts and validations to assist users in entering measurements accurately.
-  - **Assignment:** Frontend Developer E
-  - **Acceptance Criteria:** The form validates inputs in real time, displays clear error messages, and is styled per the Figma design.
+#### Admin Dashboard:
+- (Assigned to Shem)
+- Modules for user management, order oversight, dispute resolution, and content updates
 
-- **Feedback Mechanism:**
-  - **Task:** Implement a system that provides instant feedback and tips to ensure measurement accuracy, in line with the design mockups.
-  - **Assignment:** 
-  - **Acceptance Criteria:** Users receive contextual advice and warnings for common measurement errors; UI elements match *seamlessdesign*.
+#### Order Tracking Module:
+- (Assigned to George and Anne)
+- Dynamic dashboard showing current order status and order history
 
-- **Mobile Optimization:**
-  - **Task:** Optimize the module for mobile interactions with touch-friendly controls and responsive layouts as defined in the Figma file.
-  - **Assignment:** Frontend Developer F
-  - **Acceptance Criteria:** The module functions smoothly on various mobile devices and adapts to different orientations.
+#### Self-Measurement Module:
+- (Assigned to Kelly and Ham)
+- Interactive page with instructional multimedia and measurement input forms
 
----
+#### Design Selection & Order Placement Module:
+- (Assigned to Abel)
+- Interface to select designs from tailor portfolios and place orders
+- Integration of previously captured self-measurements for sizing
 
-## 3. Tailor Selection Module@Micheal
+## Backend Deliverables
 
-**Purpose:**  
-Allow clients to efficiently search for and select a tailor based on specific criteria.
+### Authentication & User Management Endpoints
+#### Registration Endpoint:
+- Handles new user registration for all roles (client, tailor, admin)
+- Data validation, role assignment, and initial email confirmation
 
-**Key Features and Tasks:**
+#### Login Endpoint:
+- Secure login with role-based token generation (JWT or similar)
+- Session management and error handling
 
-- **Search and Filtering Interface:**
-  - **Task:** Build a dynamic search interface with filters for location, pricing, and expertise, ensuring it adheres to the visual style in *seamlessdesign*.
-  - **Assignment:** Frontend Developer G
-  - **Acceptance Criteria:** Search results update in real time, with filtering options clearly displayed as per the design guidelines.
+#### Password Recovery Endpoints:
+- **Forget Password:** Accepts user requests and sends reset link via email
+- **Reset Password:** Validates tokens and updates the user password
 
-- **Tailor Profile Display:**
-  - **Task:** Design and implement detailed tailor profile cards that showcase portfolios, ratings, and customer reviews.
-  - **Assignment:** Frontend Developer H
-  - **Acceptance Criteria:** Profiles are visually appealing, with UI elements (images, fonts, and colors) that match the Figma prototypes.
+#### Token Generation & Security:
+- Secure token generation and verification process across endpoints
 
-- **Comparison Tool:**
-  - **Task:** Develop a feature that enables clients to compare multiple tailor profiles side by side, following the layout specified in *seamlessdesign*.
-  - **Assignment:** Frontend Developer G
-  - **Acceptance Criteria:** The comparison view is clear, intuitive, and supports informed decision-making.
+#### User Verification & Email Confirmation:
+- Endpoint(s) for verifying new user registrations via email confirmation
 
----
+### Database & Integration
+#### Database Schema Design:
+- User tables with role-based fields
+- Relations for storing measurement data, tailor portfolios, orders, etc.
 
-## 4. Design Selection & Order Placement Module @Abel
+#### Email Service Integration:
+- Integration with third-party email service (SMTP or API) for password reset and email verification
 
-**Purpose:**  
-Facilitate the order placement process where clients select from designs uploaded by tailors, with each design tied to a specific tailor.
-
-**Key Features and Tasks:**
-
-- **Design Display Interface:**
-  - **Task:** Create an interface that presents a catalog of designs from tailor portfolios, referencing the visual guidelines from *seamlessdesign*.
-  - **Assignment:** Abel
-  - **Acceptance Criteria:** Designs are displayed with high-quality images, detailed descriptions, and clear associations to specific tailors.
-
-- **Order Form Integration:**
-  - **Task:** Develop an order form that allows clients to select a design from a tailor’s offerings, integrating design details from the Figma blueprint.
-  - **Assignment:** Abel
-  - **Acceptance Criteria:** The form auto-populates relevant design details and is straightforward to use, matching the design layout.
-
-- **Measurement Integration:**
-  - **Task:** Integrate previously captured self-measurements into the order form to ensure accurate sizing information.
-  - **Assignment:** Abel
-  - **Acceptance Criteria:** Measurements are auto-populated and remain editable by the user while adhering to the design style.
-
-- 
-- **Order Summary and Confirmation:**
-  - **Task:** Develop a final review screen that summarizes order details, including the selected design and tailor information, before submission.
-  - **Assignment:** Abel
-  - **Acceptance Criteria:** Clients can review and confirm their order details, with the interface reflecting the design mockups.
-
----
-
-## 5. Order Tracking Module @George and Anne
-
-**Purpose:**  
-Provide clients with real-time updates on their order status.
-
-**Key Features and Tasks:**
-
-- **Dynamic Dashboard Development:**
-  - **Task:** Build a dashboard that displays current order statuses, historical orders, and delivery tracking information, styled as per *seamlessdesign*.
-  - **Assignment:** George
-  - **Acceptance Criteria:** The dashboard refreshes in real time and is accessible on both mobile and desktop platforms, with design consistency.
-
-- **Notification System:**
-  - **Task:** Implement push notifications and email alerts for paymrnt, status updates, ensuring UI elements follow the Figma guidelines.
-  - **Assignment:** Anne
-  - **Acceptance Criteria:** Notifications are timely, configurable, and visually consistent with the overall design.
-
-- **Integration with Backend:**
-  - **Task:** Ensure seamless communication with backend APIs to fetch and display order status data.
-  - **Assignment:** George
-  - **Acceptance Criteria:** Data is fetched and displayed with minimal delay and error handling is implemented as per design expectations.
-
----
-
-## 6. Tailor Dashboard Module@Glory
-
-**Purpose:**  
-Provide tailors with a dedicated interface to manage their business operations, including design uploads and order processing.
-
-**Key Features and Tasks:**
-
-- **Portfolio Management Tools:**
-  - **Task:** Develop features for tailors to upload images, descriptions, and details of their designs, following the style and layout from *seamlessdesign*.
-  - **Assignment:** Glory
-  - **Acceptance Criteria:** Portfolios are easy to update and visually align with the Figma prototypes.
-
-- **Order Management Interface:**
-  - **Task:** Build a dashboard for tailors to view and process incoming orders, including client measurements and selected designs.
-  - **Assignment:** Glory
-  - **Acceptance Criteria:** Orders are categorized (e.g., pending, in progress, completed) and the interface matches the design guidelines.
-
-- **Measurement Review Module:**
-  - **Task:** Implement a system for tailors to review client-submitted measurements and request adjustments if necessary.
-  - **Assignment:** Glory
-  - **Acceptance Criteria:** Tailors can annotate or flag discrepancies through an intuitive interface consistent with *seamlessdesign*.
-
----
-
-## 7. Admin Dashboard Module@Shem
-
-**Purpose:**  
-Empower administrators to oversee platform operations, manage user accounts, and handle disputes.
-
-**Key Features and Tasks:**
-
-- **User Management Tools:**
-  - **Task:** Create interfaces for managing client and tailor accounts, including registration approvals and profile updates, with UI elements as per the Figma design.
-  - **Assignment:** Shem
-  - **Acceptance Criteria:** Admins can search, filter, and modify user details easily and the design is consistent with the overall platform.
-
-- **Order Oversight and Dispute Resolution:**
-  - **Task:** Build a module to track orders platform-wide, monitor disputes, and manage order statuses, ensuring adherence to *seamlessdesign* aesthetics.
-  - **Assignment:** Shem
-  - **Acceptance Criteria:** Provides a consolidated view of orders with effective filtering and clear design alignment.
-
-- **Content Management System:**
-  - **Task:** Develop tools for updating instructional videos, images, and other multimedia content across the platform, guided by the Figma prototypes.
-  - **Assignment:** Shem
-  - **Acceptance Criteria:** Content updates are reflected live without a full deployment and match design expectations.
-
-- **Analytics and Reporting:**
-  - **Task:** Integrate analytics dashboards to track platform performance, user engagement, and operational metrics, following design guidelines from *seamlessdesign*.
-  - **Assignment:** Shem
-  - **Acceptance Criteria:** Reports are accurate, customizable, and offer export options (CSV, PDF) with an interface consistent with the overall design.
-
----
-
-## Task Coordination and Communication
-
-- **Weekly Stand-Ups:**  
-  All team members will participate in weekly meetings to report progress, address blockers, and reassign tasks as necessary.
-
-- **Collaboration Tools:**  
-  Utilize project management tools (e.g., Jira, Trello) to track tasks, deadlines, and individual contributions.
-
-- **Version Control:**  
-  All code must be maintained in a shared Git repository, with regular code reviews and merge requests to ensure quality.
-
-- **Documentation:**  
-  Each module should include both inline and external documentation for API interfaces and integration points, ensuring future maintainability and scalability. All design elements must align with the *seamless design* guidelines provided via Figma.
+#### API Documentation & Testing:
+- Detailed API documentation
+- Unit and integration tests for all endpoints
