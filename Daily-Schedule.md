@@ -1,264 +1,297 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><strong>Seamless Web App Development Schedule (March 17 - March 31, 2025)</strong></h1>
-<h3><strong>Objective</strong>:</h3>
-<ul>
-<li>Refine existing UI/UX elements to match design expectations.</li>
-<li>Ensure responsiveness and functional correctness across all pages.</li>
-<li>Implement missing features, finalize dashboards, and integrate essential components.</li>
-<li>Maintain consistent progress towards a complete frontend.</li>
-</ul>
-<hr>
-<h2><strong>🗓️ Week 1 (March 17 - March 22): Refinements &amp; UI/UX Corrections</strong></h2>
-<p><strong>🔹 Focus:</strong> Fix layout issues, ensure responsiveness, align components, and clean UI.</p>
-<h3><strong>Day 1 - Monday, March 17: Homepage, About Page &amp; Find Garments Refinements</strong></h3>
-<ul>
-<li>
-<p><strong>Moses &amp; Leek (Homepage)</strong></p>
-<ul>
-<li>Fix "Get Started" button to correctly navigate to the register page.</li>
-<li>Align featured garments and tailors section into a <strong>3-card row</strong> for desktop screens.</li>
-<li>Remove extra rounded oval background in "How It Works" cards (ensure it matches Figma).</li>
-<li>Ensure mobile responsiveness for <strong>all sections</strong>.</li>
-</ul>
-</li>
-<li>
-<p><strong>Cecilia (About &amp; Contact Us)</strong></p>
-<ul>
-<li>Make sure the About page is fully responsive on small devices.</li>
-<li>Fix alignment issues in the Contact Us page (<strong>ensure no overlapping on 1440px screens</strong>).</li>
-<li>Adjust layout to properly display <strong>cards vertically</strong> on smaller screens.</li>
-</ul>
-</li>
-<li>
-<p><strong>Mercy (Find Garments Page)</strong></p>
-<ul>
-<li>Ensure cards align properly (<strong>3 per row on desktop</strong>).</li>
-<li>Implement <strong>search functionality</strong> (search results update dynamically while typing or on pressing enter).</li>
-<li>Make sure both Find Garments <strong>and search results pages</strong> are mobile responsive.</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3><strong>Day 2 - Tuesday, March 18: Find Tailors Page &amp; Dashboard Navigation Refinements</strong></h3>
-<ul>
-<li>
-<p><strong>Michael (Find Tailors Page)</strong></p>
-<ul>
-<li>Ensure <strong>3-card row alignment</strong> on desktop.</li>
-<li>Implement <strong>search functionality</strong> (live search or search + enter for results page).</li>
-<li>Ensure full responsiveness of Find Tailors and search results pages.</li>
-</ul>
-</li>
-<li>
-<p><strong>Kelly &amp; Ham (Self-Measurement Page)</strong></p>
-<ul>
-<li>Ensure tutorial video is <strong>correctly embedded</strong> and loads fast.</li>
-<li>Validate input forms <strong>with real-time error handling</strong>.</li>
-<li>Ensure full mobile responsiveness.</li>
-</ul>
-</li>
-<li>
-<p><strong>Abel (Design Selection &amp; Order Placement)</strong></p>
-<ul>
-<li>Refine <strong>design selection layout</strong> and alignment.</li>
-<li>Ensure buttons work as expected and styling follows Figma.</li>
-<li>Make sure order placement form validation works correctly.</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3><strong>Day 3 - Wednesday, March 19: Dashboard Refinements (Tailor, Client, Admin)</strong></h3>
-<ul>
-<li>
-<p><strong>Glory (Tailor Dashboard)</strong></p>
-<ul>
-<li>Fix <strong>sidebar navigation</strong> so clicking links <strong>loads pages correctly inside main content</strong>.</li>
-<li>Add missing sidebar links (Garments, Orders, Profile).</li>
-<li>Remove "Measurements" from sidebar <strong>(it will now be inside the Orders page)</strong>.</li>
-<li>Ensure seamless integration with <strong>Order Details</strong> page.</li>
-</ul>
-</li>
-<li>
-<p><strong>George &amp; Anne (Order Tracking - Client Dashboard)</strong></p>
-<ul>
-<li>Ensure the order tracking system updates dynamically.</li>
-<li>Allow users to click an order and see <strong>detailed information</strong> (order status, measurements, tailor info).</li>
-</ul>
-</li>
-<li>
-<p><strong>Shem (Admin Dashboard)</strong></p>
-<ul>
-<li>Align admin dashboard <strong>to match Tailor Dashboard layout</strong>.</li>
-<li>Implement correct navigation for admin pages.</li>
-<li>Add profile avatar &amp; logout button.</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3><strong>Day 4 - Thursday, March 20: Profile &amp; Authentication Pages</strong></h3>
-<ul>
-<li>
-<p><strong>Mercy (Client Profile Page)</strong></p>
-<ul>
-<li>Ensure profile page allows users to <strong>update personal details and password</strong>.</li>
-<li>Add ability to <strong>update profile image</strong>.</li>
-<li>Ensure proper form validation.</li>
-</ul>
-</li>
-<li>
-<p><strong>Kelly &amp; Ham (Tailor Profile Page)</strong></p>
-<ul>
-<li>Ensure profile page is properly integrated within the Tailor Dashboard.</li>
-<li>Implement <strong>profile update &amp; delete account functionality</strong>.</li>
-</ul>
-</li>
-<li>
-<p><strong>Francis &amp; Eric (Authentication Pages)</strong></p>
-<ul>
-<li>Ensure login/register pages work properly.</li>
-<li>Fix <strong>Forgot Password &amp; Reset Password</strong> functionality.</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3><strong>Day 5 - Friday, March 21: Notifications &amp; Messaging System</strong></h3>
-<ul>
-<li>
-<p><strong>Glory &amp; George (Tailor Messaging System)</strong></p>
-<ul>
-<li>Implement <strong>WhatsApp-style</strong> messaging between tailors, clients, and admins.</li>
-<li>Clicking a notification should open the correct <strong>chat conversation</strong>.</li>
-</ul>
-</li>
-<li>
-<p><strong>Shem (Admin Notifications &amp; Messages)</strong></p>
-<ul>
-<li>Ensure <strong>admin can communicate</strong> with clients and tailors.</li>
-<li>Implement a <strong>simple chat UI inside Admin Dashboard</strong>.</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h2><strong>🗓️ Week 2 (March 25 - March 29): Feature Expansion &amp; API Integration</strong></h2>
-<p><strong>🔹 Focus:</strong> Implement missing features, integrate frontend with backend API, test workflows.</p>
-<h3><strong>Day 6 - Monday, March 25: API Integration for Core Features</strong></h3>
-<ul>
-<li>
-<p><strong>Mercy &amp; Michael (Search &amp; Filtering APIs)</strong></p>
-<ul>
-<li>Connect <strong>Find Garments &amp; Find Tailors</strong> to the backend API for live data.</li>
-<li>Ensure <strong>search results update dynamically</strong>.</li>
-</ul>
-</li>
-<li>
-<p><strong>Kelly &amp; Ham (Self-Measurement API)</strong></p>
-<ul>
-<li>Integrate <strong>measurement submission API</strong>.</li>
-<li>Ensure proper validation before sending data.</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3><strong>Day 7 - Tuesday, March 26: Order Placement &amp; Payment Integration</strong></h3>
-<ul>
-<li>
-<p><strong>Abel (Order API Integration)</strong></p>
-<ul>
-<li>Connect <strong>order placement form</strong> to backend API.</li>
-<li>Ensure orders store correctly and retrieve data properly.</li>
-</ul>
-</li>
-<li>
-<p><strong>Joshua (Payment API Integration)</strong></p>
-<ul>
-<li>Implement <strong>Mpesa API integration</strong> for seamless payment processing.</li>
-<li>Ensure payment confirmation <strong>updates order status</strong>.</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3><strong>Day 8 - Wednesday, March 27: Dashboard Analytics &amp; Charts</strong></h3>
-<ul>
-<li>
-<p><strong>Glory &amp; George (Tailor Dashboard Analytics)</strong></p>
-<ul>
-<li>Connect <strong>dashboard charts</strong> to backend API using real data.</li>
-</ul>
-</li>
-<li>
-<p><strong>Shem (Admin Dashboard Analytics)</strong></p>
-<ul>
-<li>Implement <strong>admin charts &amp; reports</strong> for user statistics, payments, orders.</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3><strong>Day 9 - Thursday, March 28: Finalizing UI/UX &amp; Error Handling</strong></h3>
-<ul>
-<li><strong>All Team Members</strong>
-<ul>
-<li><strong>Fix UI bugs, improve styling, and refine responsiveness</strong>.</li>
-<li>Ensure <strong>error handling &amp; user feedback messages are in place</strong>.</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3><strong>Day 10 - Friday, March 29: Full System Testing &amp; Debugging</strong></h3>
-<ul>
-<li><strong>Entire Team</strong>
-<ul>
-<li>Perform a <strong>full UI/UX walkthrough</strong>.</li>
-<li>Identify &amp; <strong>fix remaining bugs</strong> before final submission.</li>
-<li>Ensure <strong>all pages work correctly across different devices</strong>.</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h2><strong>🗓️ Week 3 (March 30 - March 31): Final Review &amp; Deployment</strong></h2>
-<p><strong>🔹 Focus:</strong> Final refinements, last-minute fixes, prepare for deployment.</p>
-<h3><strong>Day 11 - Saturday, March 30: Code Review &amp; Documentation</strong></h3>
-<ul>
-<li><strong>Each team member reviews their code for issues.</strong></li>
-<li><strong>Janet (Backend)</strong> ensures API documentation is finalized.</li>
-<li><strong>Frontend team</strong> documents <strong>component structures, how to use them, and their dependencies</strong>.</li>
-</ul>
-<hr>
-<h3><strong>Day 12 - Sunday, March 31: Deployment Preparation</strong></h3>
-<ul>
-<li>
-<p><strong>Frontend Team</strong></p>
-<ul>
-<li>Deploy Vue frontend to <strong>Vercel or Netlify</strong>.</li>
-</ul>
-</li>
-<li>
-<p><strong>Backend Team</strong></p>
-<ul>
-<li>Deploy Express backend to <strong>Railway or DigitalOcean</strong>.</li>
-<li>Ensure <strong>database migration scripts run smoothly</strong>.</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h2><strong>Final Summary</strong></h2>
-<h3><strong>Key Goals for Each Role</strong></h3>
+# Seamless Project Sprint Plan
 
-Role | Responsibilities
--- | --
-Moses & Leek | Homepage Refinements, Navigation Fixes
-Cecilia | About & Contact Page Styling
-Mercy & Michael | Find Garments & Tailors Pages, Search Functionality
-Kelly & Ham | Self-Measurement, Profile Pages
-Abel | Order Placement, Design Selection
-Glory & George | Tailor Dashboard, Order Tracking, Analytics
-Shem | Admin Dashboard Implementation
-Francis & Eric | Authentication System Fixes
-Joshua | Payment Integration
-Janet | API Documentation & Testing
+## Team Members & Their Areas
 
+- **Home Page**: Moses & Leek
+- **About & Contact Us Pages**: Abel
+- **Find Garments Page**: Mercy
+- **Find Tailors Page**: Michael
+- **Tailor Dashboard**: Glory, George, & Anne
+- **Admin Dashboard**: Shem
+- **Client Dashboard**: Kelly & Ham
 
-<hr>
-<p>This schedule ensures <strong>continuous progress</strong> with well-defined <strong>milestones</strong> each day. Team members <strong>retain their initial assignments</strong>, refining their previous work before moving into <strong>new implementations</strong>.</p></body></html><!--EndFragment-->
-</body>
-</html>
+## Week 1: Refinement & Initial Integration (Tuesday – Friday)
+
+### Day 1 (Tuesday – Today)
+
+#### Home Page (Moses & Leek):
+- Review current Home page against Figma guidelines.
+- Fix the "Get Started" button to correctly link to the register page.
+- Audit the Featured Garments and Tailors sections for card alignment (currently 2 per row) and plan adjustments for a 3‑card layout on desktop.
+- Flag issues with the "How it works" cards (extra rounded oval background).
+
+#### About & Contact Us (Abel):
+- Audit the About page for responsiveness and design consistency.
+- Review the Contact Us page design (e.g. card overlaps on a 1440px screen) and note improvements needed.
+- Prepare a detailed plan aligning both pages with the Figma design.
+
+#### Find Garments Page (Mercy):
+- Review the card layout and identify fixes for a three‑card desktop layout.
+- Plan the implementation of live search/filter functionality.
+
+#### Find Tailors Page (Michael):
+- Review current card layout and plan for a 3‑card desktop grid.
+- Outline initial steps for implementing search functionality.
+
+#### Tailor Dashboard (Glory, George, Anne):
+- Hold a quick sync to discuss the dashboard's current sidebar and main content layout.
+- Identify which sidebar links need refining (e.g. ensuring each link opens the appropriate view).
+- Sketch improvements for the profile avatar section (display name, email, and logout button) and note the need to include the seamless logo linking to the Client Dashboard.
+
+#### Admin Dashboard (Shem):
+- Review the Tailor Dashboard design as a reference.
+- Outline the initial layout and identify key components (sidebar, fake data charts, etc.) for the Admin Dashboard.
+
+#### Client Dashboard (Kelly & Ham):
+- Study the Tailor Dashboard layout to use as a template.
+- Begin planning the Client Dashboard structure, including sidebar links and fake chart integrations.
+
+### Day 2 (Wednesday)
+
+#### Home Page (Moses & Leek):
+- Implement the "Get Started" button fix.
+- Begin adjusting the Featured Garments/Tailors sections so that cards display in rows of three.
+- Start applying mobile-responsive tweaks.
+
+#### About & Contact Us (Abel):
+- Begin implementing responsive design fixes for the About page.
+- Start reworking the Contact Us page layout to prevent card overlaps and ensure vertical stacking on smaller devices.
+
+#### Find Garments (Mercy):
+- Code a prototype of live search filtering (as the user types) and map out a separate search results page if needed.
+- Adjust card spacing and alignment.
+
+#### Find Tailors (Michael):
+- Implement a basic version of search functionality (live filtering and "enter-to-search" action).
+- Refine the card grid for a three‑per-row layout.
+
+#### Tailor Dashboard (Glory, George, Anne):
+- Start coding sidebar navigation so that clicking "Dashboard," "Orders," etc., loads the corresponding main content.
+- Add preliminary links for posting and viewing garments.
+- Update the profile avatar area with placeholder info.
+
+#### Admin Dashboard (Shem):
+- Kick off development of the basic Admin Dashboard layout using the Tailor Dashboard as a reference.
+- Integrate placeholder fake data for charts.
+
+#### Client Dashboard (Kelly & Ham):
+- Begin coding the initial Client Dashboard layout with sidebar integration.
+- Add fake data elements for charts and test basic navigation.
+
+### Day 3 (Thursday)
+
+#### Home Page (Moses & Leek):
+- Remove the extra rounded oval background from the "How it works" cards as per design specs.
+- Conduct cross‑device tests for responsiveness.
+
+#### About & Contact Us (Abel):
+- Continue responsive adjustments and refine the layout for both pages.
+- Ensure that the About page content and Contact Us cards adhere to the Figma design.
+
+#### Find Garments (Mercy):
+- Complete the search results page functionality and ensure smooth filtering.
+- Test the updated card alignment on desktop and mobile.
+
+#### Find Tailors (Michael):
+- Finalize search functionality (live filter and dedicated results page) and test for UX consistency.
+- Validate the three‑card layout on standard screens.
+
+#### Tailor Dashboard (Glory, George, Anne):
+- Integrate fake data into the dashboard charts and verify calculations.
+- Test all sidebar links and ensure that navigation flows correctly.
+- Begin basic implementation of a notifications page (for chat-like messaging).
+
+#### Admin Dashboard (Shem):
+- Expand the Admin Dashboard by adding additional sidebar pages.
+- Test layout responsiveness and ensure consistency with the Tailor Dashboard design.
+
+#### Client Dashboard (Kelly & Ham):
+- Continue developing additional Client Dashboard pages.
+- Work on linking sidebar items to the correct main content views and test responsiveness.
+
+### Day 4 (Friday)
+
+#### Home Page (Moses & Leek):
+- Conduct a final round of testing and debugging (both desktop and mobile).
+- Prepare a brief report on completed fixes for team review.
+
+#### About & Contact Us (Abel):
+- Finalize design and responsiveness for both pages.
+- Fix any issues with layout overlaps or responsiveness, and document changes.
+
+#### Find Garments (Mercy) & Find Tailors (Michael):
+- Each finalizes and tests their respective search functionalities and card layouts.
+- Address any UI glitches and refine animations (if any).
+
+#### Tailor Dashboard (Glory, George, Anne):
+- Work on implementing the notifications/chat page for real-time communication (using fake data).
+- Finalize sidebar interactions and begin linking profile avatar clicks to a dedicated profile page where tailors can update details.
+
+#### Admin Dashboard (Shem):
+- Refine the dashboard's interactive elements and ensure every sidebar link works.
+- Ensure the fake data charts are visually consistent.
+
+#### Client Dashboard (Kelly & Ham):
+- Polish the Client Dashboard layout and sidebar interactions.
+- Finalize fake data integration and document any issues for the next phase.
+
+## Week 2: Integration & Feature Enhancement (Next Monday – Friday)
+
+### Day 5 (Monday)
+
+#### Home Page (Moses & Leek):
+- Begin integration with the other pages to ensure a cohesive design system.
+- Check that updated components (buttons, card layouts) work in tandem with global styling.
+
+#### About & Contact Us (Abel):
+- Integrate these pages with sitewide navigation.
+- Prepare brief documentation on design decisions for team alignment.
+
+#### Find Garments (Mercy) & Find Tailors (Michael):
+- Add UI polish (animations, hover effects) to the search results pages.
+- Collaborate to ensure the search behavior is consistent across both pages.
+
+#### Tailor Dashboard (Glory, George, Anne):
+- Start building out the chat/notifications functionality: design a simple UI for real‑time messaging (like WhatsApp) using placeholder data.
+- Refine sidebar link functionality based on Friday's feedback.
+
+#### Admin Dashboard (Shem):
+- Begin simulating backend data integration (using Axios calls with fake data) to mimic real data flows.
+- Adjust UI elements as needed.
+
+#### Client Dashboard (Kelly & Ham):
+- Link all sidebar items to their respective content areas.
+- Test that fake data charts render correctly and the overall layout remains responsive.
+
+### Day 6 (Tuesday)
+
+#### Home Page (Moses & Leek):
+- Tackle any remaining responsive issues and incorporate integration feedback.
+
+#### About & Contact Us (Abel):
+- Fix bugs identified during Monday's integration tests and polish transitions/animations.
+
+#### Find Garments (Mercy) & Find Tailors (Michael):
+- Fine‑tune search functionality (e.g., error states, empty results feedback).
+- Write basic test cases to validate search behavior.
+
+#### Tailor Dashboard (Glory, George, Anne):
+- Refine the chat UI: implement sample conversation flows using fake data.
+- Test profile page navigation from the sidebar's avatar section.
+
+#### Admin Dashboard (Shem):
+- Continue integrating fake data and refine interactive elements; ensure every link functions as expected.
+
+#### Client Dashboard (Kelly & Ham):
+- Improve navigation between dashboard pages and test chart updates.
+- Validate UI consistency with the Tailor and Admin dashboards.
+
+### Day 7 (Wednesday)
+
+#### Home Page (Moses & Leek):
+- Finalize documentation and ensure all fixes are pushed to the shared repository.
+
+#### About & Contact Us (Abel):
+- Conduct comprehensive device testing and gather internal feedback for last-minute tweaks.
+
+#### Find Garments (Mercy) & Find Tailors (Michael):
+- Finalize test cases for search functionality and fix any remaining UI glitches.
+
+#### Tailor Dashboard (Glory, George, Anne):
+- Begin developing the dedicated profile page where tailors can update their profile, delete accounts, and update profile images.
+
+#### Admin Dashboard (Shem):
+- Start adding admin-specific interactive features (e.g., user management views) using placeholder data.
+
+#### Client Dashboard (Kelly & Ham):
+- Begin developing additional client-specific pages (such as a profile/settings page) and ensure smooth sidebar-to-page transitions.
+
+### Day 8 (Thursday)
+
+#### Home Page (Moses & Leek):
+- Address any lingering issues from cross-device testing and finalize documentation.
+
+#### About & Contact Us (Abel):
+- Implement final tweaks and polish UI transitions for a seamless user experience.
+
+#### Find Garments (Mercy) & Find Tailors (Michael):
+- Optimize loading times and responsiveness; double-check that the search UI is intuitive.
+
+#### Tailor Dashboard (Glory, George, Anne):
+- Finalize the profile page and ensure the chat/notification system is fully linked to the sidebar navigation.
+
+#### Admin Dashboard (Shem):
+- Complete remaining layout fixes and verify that all interactive elements work on both desktop and mobile.
+
+#### Client Dashboard (Kelly & Ham):
+- Wrap up integration of all pages and conduct thorough testing of navigation and responsiveness.
+
+### Day 9 (Friday)
+
+#### All Teams – Integrated Testing & Demo:
+- Conduct a cross‑functional integration test covering Home, About/Contact, Find Garments, Find Tailors, and all three Dashboards.
+- Each subgroup leads a brief demo:
+  - Moses & Leek: Present Home page updates.
+  - Abel: Showcase About & Contact pages.
+  - Mercy & Michael: Demonstrate search functionality on Garments and Tailors pages.
+  - Tailor Dashboard Team (Glory, George, Anne): Demo sidebar navigation, notifications/chat, and profile page.
+  - Shem: Present the Admin Dashboard features.
+  - Kelly & Ham: Walk through the Client Dashboard.
+- Collect bug reports and compile a prioritized list for the next week.
+
+## Week 3: Bug Fixes, Final Integration & Polish (Next Monday – Friday)
+
+### Day 10 (Monday)
+
+#### Everyone:
+- Begin addressing the bugs and issues flagged during Friday's integrated testing.
+
+#### Home Page (Moses & Leek):
+- Fix any UI/UX inconsistencies and update final documentation.
+
+#### About/Contact (Abel):
+- Resolve responsive glitches and polish transitions.
+
+#### Find Garments (Mercy) & Find Tailors (Michael):
+- Tackle search-related bugs and ensure error handling is robust.
+
+#### Tailor Dashboard (Glory, George, Anne):
+- Resolve navigation or chat/profile issues and re‑test sidebar interactions.
+
+#### Admin Dashboard (Shem):
+- Address interactive bugs and refine fake data visualizations.
+
+#### Client Dashboard (Kelly & Ham):
+- Correct navigation and layout issues; verify consistency with other dashboards.
+
+### Day 11 (Tuesday)
+
+#### Full Team QA Session:
+- Each member performs user‑experience testing on both desktop and mobile for their pages.
+- Focus on verifying navigation flows, responsiveness, and search functionalities.
+- Continue iterative bug fixes throughout the day.
+
+### Day 12 (Wednesday)
+
+#### Final QA & Sign‑Off Preparation:
+- Conduct a final round of integrated testing.
+- Each team member signs off on their respective pages.
+- Prepare a final demo meeting for end‑of‑day review.
+
+### Day 13 (Thursday)
+
+#### Buffer Day for Spillover Tasks:
+- Address any last‑minute issues that emerged during final testing.
+- Hold a team meeting to review the final state of all pages and confirm that all pages are responsive, aligned with Figma designs, and all functionalities (search, navigation, chat, fake data charts) are integrated.
+
+### Day 14 (Friday)
+
+#### Final Review & Handover:
+- Present a final integrated demo of the entire frontend application to the team and stakeholders.
+- Document lessons learned, finalize all documentation, and prepare a handover package for next phase/backend integration if required.
+
+## End of Month
+
+#### Final Sign-Off:
+- Obtain final approvals from team leads.
+- Archive all documentation and set high‑level priorities for the next sprint/month.
